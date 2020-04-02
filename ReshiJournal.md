@@ -1,6 +1,3 @@
-# ReshiJournal
-
-
 Reshi Pasupuleti 
 CpS 209  
 
