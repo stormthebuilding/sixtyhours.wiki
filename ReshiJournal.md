@@ -1,0 +1,15 @@
+# ReshiJournal
+
+
+Reshi Pasupuleti 
+CpS 209  
+
+Date: 2/4/20
+
+Accomplished: Initail team meeting. Brainstormed ideas and eventually settled on concept of Storm the House. Discussed the project proposal
+
+Time: 13 minutes 59 seconds
+
+Accomplished: Worked on the Project proposal
+
+Time: 35 minutes
