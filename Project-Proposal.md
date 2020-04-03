@@ -6,10 +6,10 @@ Welcome to Storm the Stronghold, a base defense shooter game! Evil robots have t
 ## **Game Details**
 
 ### **Game Play:**
-The initial game page shows three choices for the difficulty level and a box to enter your name. When the user clicks one of the difficulty buttons, the game starts, and the robots starts attacking the stronghold. The user eliminates the enemy robots by clicking on them with the mouse and prevents them from attacking the stronghold. The number of robots will increase the longer the game goes on. 
+The initial game page shows three choices for the difficulty level and a box to enter your name. When the user clicks one of the difficulty buttons, the game starts, and the robots start attacking the stronghold. The user eliminates the enemy robots by clicking on them with the mouse and prevents them from attacking the stronghold. The number of robots will increase the longer the game goes on. 
 
 ### **Point System:**
-The points are determined by how many enemies you have eliminated. Each enemy you eliminate will earn you a specific amount of points, which is based on the type of the enemy. Eliminating more powerful enemies will give you more points and eliminating weaker enemies will give you less points. Points can be used to upgrade your weapons or gain buffs and items. The time that the fort stays intact will be recorded, and the longest times are added to a High Score list that can be accessed at the main menu. 
+The points are determined by how many enemies you have eliminated. Each enemy you eliminate will earn you a specific amount of points, which is based on the type of the enemy. Eliminating more powerful enemies will give you more points and eliminating weaker enemies will give you fewer points. Points can be used to upgrade your weapons or gain buffs and items. The time that the fort stays intact will be recorded, and the longest times are added to a High Score list that can be accessed at the main menu. 
 
 ### **Difficulty Levels:**
 There will be three levels of difficulty that the player can choose from: Normal, Hard, and Insane.  
@@ -26,7 +26,7 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 •	Title Screen  
 •	About Screen  
 •	Help Screen  
-•	High Score Screen  
+•	High Score Screen
 •	Cheat Mode   
 •	3 levels of difficulty    
 •	Basic game play (enemies are not animated)  
@@ -38,10 +38,11 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 
 •	Animation    
 •	Different types of enemies (enemies with ranged attack)  
-•	Different weapons     
+•	More than one kind of weapon     
 
 ### **Bonus** 
 •	Allies     
 •	Combat buffs    
-•	Special items    
+•	Special items
+•	Different Weapons  
 •	Different maps   
