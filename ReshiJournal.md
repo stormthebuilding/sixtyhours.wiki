@@ -17,3 +17,7 @@ Date: 3/4/20
 Accomplished: Final changes to project proposal and meeting with instructor and teammates.
 
 Time: 50 minutes 47 seconds
+
+Accomplished: Updated Difficulty Level specifications in the project specifications based on the instructor's instructions.
+
+Time: 10 minutes
