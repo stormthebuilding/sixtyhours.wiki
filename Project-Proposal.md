@@ -37,7 +37,7 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 ### **A+ level**
 
 •	Animation    
-•	Different types of enemies     
+•	Different types of enemies (enemies with ranged attack)  
 •	Different weapons     
 
 ### **Bonus** 
@@ -45,5 +45,3 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 •	Combat buffs    
 •	Special items    
 •	Different maps   
-
-
