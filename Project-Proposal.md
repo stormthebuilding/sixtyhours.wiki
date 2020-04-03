@@ -36,14 +36,14 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 
 ### **A+ level**
 
-•	Animation
-•	Different types of enemies   
-•	Different weapons  
+•	Animation    
+•	Different types of enemies     
+•	Different weapons     
 
 ### **Bonus** 
-•	Allies   
-•	Combat buffs  
-•	Special items  
-•	Different maps
+•	Allies     
+•	Combat buffs    
+•	Special items    
+•	Different maps   
 
 
