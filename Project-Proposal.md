@@ -22,7 +22,7 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
  
 ## **Features**
 
-### **C-level**
+### **A- Level**
 •	Title Screen  
 •	About Screen  
 •	Help Screen  
@@ -31,12 +31,12 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 •	3 levels of difficulty    
 •	Basic game play (enemies are not animated)  
 •	Point system  
-
-### **B-level**
 •	Game save/load  
-•	Animation and sound  
+•	Sound  
 
-### **A-level**
+### **A+ level**
+
+•	Animation
 •	Different types of enemies   
 •	Different weapons  
 
