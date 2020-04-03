@@ -1,4 +1,4 @@
-### **Project Proposal**
+# **Project Proposal**
 
 Overview
 Welcome to Storm the Stronghold! You are a marksman entrusted with protecting the stronghold. Evil robots have taken over Earth and have come to destroy the fort. It is your job to hold out the fort for as long as you can. You can eliminate the enemy robots by shooting at them with your mouse (the gun). Your gun has a clip that holds a limited number of shots. Once you’re fired all your shots you must reload your clip by clicking on a reload button. Failing to stop the enemy robots before they reach the stronghold will result in damage to the stronghold and will eventually cause the stronghold to be destroyed. The robots may be armed with swords or guns.
