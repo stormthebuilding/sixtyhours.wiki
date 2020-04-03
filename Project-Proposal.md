@@ -23,14 +23,14 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 ## **Features**
 
 ### **C-level**
-•	Title Screen
-•	About Screen
-•	Help Screen
-•	High Score Screen
-•	Cheat Mode 
-•	3 levels of difficulty  
-•	Basic game play (enemies are not animated)
-•	Scoring 
+•	Title Screen  
+•	About Screen  
+•	Help Screen  
+•	High Score Screen  
+•	Cheat Mode   
+•	3 levels of difficulty    
+•	Basic game play (enemies are not animated)  
+•	Scoring   
 
 ### **B-level**
 •	Game save/load
