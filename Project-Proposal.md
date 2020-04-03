@@ -46,6 +46,6 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 ### **Bonus** 
 •	Allies     
 •	Combat buffs    
-•	Special items
+•	Special items     
 •	Different Weapons  
 •	Different maps   
