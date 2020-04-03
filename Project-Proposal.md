@@ -18,7 +18,7 @@ There will be three levels of difficulty that the player can choose from: Normal
 The program will run on a Windows 10 platform and will have a GUI interface built using Java. It will work on a 1440x900 display. It will have a Title Screen to allow the user to select the difficulty level and to load a new game. The Title screen will have buttons to an About screen showing the programmer credits, a Help screen telling the user how to play, and a High Score screen displaying a list of top scorers. 
 
 ### **Sketch**
- 
+ ![](https://github.com/stormthebuilding/sixtyhours/blob/master/MicrosoftTeams-image.png)
  
 ## **Features**
 
