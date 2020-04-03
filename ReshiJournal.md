@@ -10,3 +10,10 @@ Time: 13 minutes 59 seconds
 Accomplished: Worked on the Project proposal
 
 Time: 35 minutes
+
+
+Date: 3/4/20
+
+Accomplished: Final changes to project proposal and meeting with instructor and teammates.
+
+Time: 50 minutes 47 seconds
