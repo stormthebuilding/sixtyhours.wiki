@@ -15,7 +15,9 @@ The points are determined by how many enemies you have eliminated. Each enemy yo
 Score = All Acquired Points + Time your fortress has more than 90% health * 20 + Time your fortress is not destroyed but has less than 90% health * 15.
 
 ### **Difficulty Levels:**
-There will be three levels of difficulty that the player can choose from: Normal, Hard, and Insane.  
+There will be three levels of difficulty that the player can choose from: Normal, Hard, and Insane. 
+The number of enemy robots released will increase correspondingly with the progress in difficulty level from normal to hard and to insane.
+With increase in difficulty level it will also take greater efficiency on the user's part to destroy the robots and keep the stronghold from being destroyed. 
 
 ### **Technical Aspects:**
 The program will run on a Windows 10 platform and will have a GUI interface built using Java. It will work on a 1440x900 display. It will have a Title Screen to allow the user to select the difficulty level and to load a new game. The Title screen will have buttons to an About screen showing the programmer credits, a Help screen telling the user how to play, and a High Score screen displaying a list of top scorers. 
