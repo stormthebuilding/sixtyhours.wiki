@@ -1,1 +1,1 @@
-Welcome to the sixtyhours wiki!
+Caleb Nguyen's Journal
