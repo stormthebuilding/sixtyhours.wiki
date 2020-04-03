@@ -1,7 +1,7 @@
 # **Project Proposal**
 
 ## **Overview**
-Welcome to Storm the Stronghold, a base defense shooter game! Evil robots have taken over Earth, and are trying to break into the stronghold. You are a marksman entrusted with protecting the stronghold. It is your job to hold out the fort for as long as you can by stopping the robots before they can get to the fort and and damage it. You can eliminate the robots by shooting them down with your choice of weapon. Different types of robots will have distinctive characteristics; some will move faster, some will be more protected, and some can attack your fortress from a distance.
+Welcome to Storm the Stronghold, a base defense shooter game! Evil robots have taken over Earth, and are trying to break into the stronghold. You are a marksman entrusted with protecting the stronghold. It is your job to hold out the fort for as long as you can by stopping the robots before they can get to the fort and and damage it. You can eliminate the robots by shooting them down with your choice of weapon. Different types of robots will have distinctive characteristics; some will move faster, some will have more armor, and some can attack your fort from a distance.
  
 ## **Game Details**
 
