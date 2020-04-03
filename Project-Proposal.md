@@ -33,16 +33,16 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 •	Scoring   
 
 ### **B-level**
-•	Game save/load
-•	Animation and sound
+•	Game save/load  
+•	Animation and sound  
 
 ### **A-level**
-•	Different types of enemies 
-•	Different weapons
+•	Different types of enemies   
+•	Different weapons  
 
-### **Bonus**
-•	Allies 
-•	Combat buffs
-•	Special items
+### **Bonus** 
+•	Allies   
+•	Combat buffs  
+•	Special items  
 
 
