@@ -30,7 +30,7 @@ The program will run on a Windows 10 platform and will have a GUI interface buil
 •	Cheat Mode   
 •	3 levels of difficulty    
 •	Basic game play (enemies are not animated)  
-•	Scoring   
+•	Point system  
 
 ### **B-level**
 •	Game save/load  
