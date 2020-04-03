@@ -1,2 +1,2 @@
-|Date|Work Accomplished|Time Spent|
-|----|-----------------|----------|
+|Date|Accomplished|Time|
+|----|------------|----|
