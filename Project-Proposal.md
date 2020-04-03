@@ -1,28 +1,28 @@
 # **Project Proposal**
 
-Overview
+## **Overview**
 Welcome to Storm the Stronghold! You are a marksman entrusted with protecting the stronghold. Evil robots have taken over Earth and have come to destroy the fort. It is your job to hold out the fort for as long as you can. You can eliminate the enemy robots by shooting at them with your mouse (the gun). Your gun has a clip that holds a limited number of shots. Once you’re fired all your shots you must reload your clip by clicking on a reload button. Failing to stop the enemy robots before they reach the stronghold will result in damage to the stronghold and will eventually cause the stronghold to be destroyed. The robots may be armed with swords or guns.
  
-Game Details
+## **Game Details**
 
-Game Play:
+### **Game Play:**
 The initial game page shows three choices for the difficulty level and a box to enter your name. When the user clicks one of the difficulty buttons, the game starts, and the robots starts attacking the stronghold. The user eliminates the enemy robots by clicking on them with the mouse and prevents them from attacking the stronghold. The number of robots will increase the longer the game goes on. 
 
-Point System:
+### **Point System:**
 The points are determined by how many enemies you have eliminated. Each enemy you eliminate will earn you a specific amount of points, which is based on the type of the enemy. Eliminating more powerful enemies will give you more points and eliminating weaker enemies will give you less points. Points can be used to upgrade your weapons or gain buffs and items. The time that the fort stays intact will be recorded, and the longest times are added to a High Score list that can be accessed at the main menu. 
 
-Difficulty Levels:
+### **Difficulty Levels:**
 There will be three levels of difficulty that the player can choose from: Normal, Hard, and Insane.  
 
-Technical Aspects:
+### **Technical Aspects:**
 The program will run on a Windows 10 platform and will have a GUI interface built using Java. It will work on a 1440x900 display. It will have a Title Screen to allow the user to select the difficulty level and to load a new game. The Title screen will have buttons to an About screen showing the programmer credits, a Help screen telling the user how to play, and a High Score screen displaying a list of top scorers. 
 
-Sketch
+### **Sketch**
  
  
-Features
+## **Features**
 
-C-level
+### **C-level**
 •	Title Screen
 •	About Screen
 •	Help Screen
@@ -32,15 +32,15 @@ C-level
 •	Basic game play (enemies are not animated)
 •	Scoring 
 
-B-level
+### **B-level**
 •	Game save/load
 •	Animation and sound
 
-A-level
+### **A-level**
 •	Different types of enemies 
 •	Different weapons
 
-Bonus
+### **Bonus**
 •	Allies 
 •	Combat buffs
 •	Special items
