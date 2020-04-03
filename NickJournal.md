@@ -1,5 +1,4 @@
 Nick Wang's Journal (Storm the Building) CPS 209
-
 ==================================================================
 Date April, 2
 
