@@ -1,0 +1,1 @@
+# Storm the Stronghold Game Specification. 
