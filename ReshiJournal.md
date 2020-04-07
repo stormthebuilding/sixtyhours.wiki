@@ -25,6 +25,6 @@ Time: 10 minutes
 
 Date: 3/6/20
 
-Accomplished: Coding responsibilities meeting.
+Accomplished: Coding responsibilities assigned.
 
 Time: 17 minutes 52 seconds
