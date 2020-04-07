@@ -1,11 +1,10 @@
 Nick Wang's Journal (Storm the Building) CPS 209
 ==================================================================
-Date April, 2
 
-Have a meeting with Caleb and prepare for the project.
---11min 21sec
-
-Make a sketch for the project and discuss with Caleb for more details
---30min
-
-==================================================================
+Date   | Tasks Accomplished                                                              | Time Spent (hours) |
+-------|---------------------------------------------------------------------------------|--------------------|
+4/2/20 | Team meetings. Prepare for the project.                                         | 0.33               |
+       | Make a sketch for the project and discuss about details with teammates.         | 0.5                |
+4/3/20 | Updated proposal based on feedback.                                             | 0.25               |
+4/6/20 | Assigned developer responsibilities meeting.                                    | 0.33               |
+       |                                                                                 |                    |
