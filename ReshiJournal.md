@@ -21,3 +21,10 @@ Time: 50 minutes 47 seconds
 Accomplished: Updated Difficulty Level specifications in the project specifications based on the instructor's instructions.
 
 Time: 10 minutes
+
+
+Date: 3/6/20
+
+Accomplished: Coding responsibilities meeting.
+
+Time: 17 minutes 52 seconds
