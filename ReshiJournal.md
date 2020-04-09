@@ -47,4 +47,4 @@ Time: 1 hour 55 minutes
 |          | Discussed the project proposal.                                                                               |               |
 |          | Worked on the Project proposal                                                                                |               |
 | 4/3/2020 | Final changes to project proposal and meeting with instructor and teammates.                                  | 1hr 47 sec    |
-|          | Updated Difficulty Level specifications in the project specifications based on the instructor's instructions. |               |
+|          | Updated Difficulty Level specifications in the project specifications based on the instructor's instructions. | 4/6/2020 | Coding responsibilities meeting. | 17 min 52 sec |
