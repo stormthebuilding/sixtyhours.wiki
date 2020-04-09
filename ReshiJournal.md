@@ -38,8 +38,4 @@ Date: 4/9/20
 Accomplished: High Score Design wiki document. Created HighScore class, Score class, unit tests for High Score class and Score class.
 Image sketches for High Score Achiever screen and List of High Scores screen.
 
-Time: 1 hour 55 minutes
-
-| Date     | Task Accomplished                                                                                                       | Time Spent |
-|----------|-------------------------------------------------------------------------------------------------------------------------------|--|------------|
-| 4/2/2020 | Initail team meeting. Brainstormed ideas and eventually settled on concept of Storm the House. Discussed the project proposal |  |            |
+Time: 1 hour 55 minutes            |
