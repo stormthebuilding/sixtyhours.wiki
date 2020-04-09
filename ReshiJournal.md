@@ -41,12 +41,9 @@ Image sketches for High Score Achiever screen and List of High Scores screen.
 Time: 1 hour 55 minutes           
 
 
-
-| Date     | Task Accomplished                                                                                | Time Spent    |
-|----------|--------------------------------------------------------------------------------------------------|---------------|
-| 4/2/2020 | Initail team meeting. Brainstormed ideas and eventually settled on concept of Storm the House.   | 48 min 59 sec |
-|          | Discussed the project proposal.                                                                  |               |
-|          | Worked on the Project proposal                                                                   |               |
-| 4/3/2020 | Final changes to project proposal and meeting with instructor and teammates.                     | 1hr 47 sec    |
-|          | Updated Difficulty Level specifications in the project specifications based on the instructor's  |               |
-|          | instructions.                                                                                    |               |
+Date	Task Accomplished	Time Spent
+4/2/2020	Initail team meeting. Brainstormed ideas and eventually settled on concept of Storm the House. 	48 min 59 sec
+	Discussed the project proposal.	
+	Worked on the Project proposal	
+4/3/2020	Final changes to project proposal and meeting with instructor and teammates.	1hr 47 sec
+	Updated Difficulty Level specifications in the project specifications based on the instructor's instructions.	
