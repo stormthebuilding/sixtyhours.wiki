@@ -2,13 +2,20 @@
 
 # Project Overview
 
-# Characters
-
 # Gameplay
+The goal of the game is to keep the fortress from being destroyed for as long as possible. Enemies will come in waves, each more difficult than the last. The player has two different actions: attack or shop, both are accessible at any time during the game. To attack, the player uses the mouse to click the spot to attack, if they clicked an enemy, health is taken from that enemy.  Each attack will decrease the amount of ammo in the players weapon, and the player must reload when that amount reaches zero.  The player can also use the shop to buy upgrades for a variety of different things. The game will continue until the fortress' health reaches zero, at which point the player loses and the final score is added to the highscores menu.
+
+# Enemies
+The enemies that are attacking the fortress are robots. Different robots have different types of attacks, different amounts of health, and give different amounts of points for being destroyed. There are 4 different types of robots: basic, advanced, flying, and heavy. Basic are the weakest in attack and health. Advanced are the same as basic except they are stronger in attack and health than basic. Flying move fast and have low health but cannot be targeted by ground defenses. Heavy has the highest amount of health and high damage but move very slowly.
+
+# Shop
+At the shop the player can spend coins obtained from defeating enemies on equipment, upgrades, or structures. Equipment includes a variety of different types of weapons, buffs, and utilities that will make destroying enemies easier. Upgrades include upgrading current gear that the player has purchased or making structures more efficient. Structures include extra defenses that the enemies have to fight through as well as different types of turrets that will automatically fire at enemies passing by.
 
 # Scoring
+Scoring is determined in several different ways. The player can gain points by defeating enemies and upgrading equipment. Points will also be added based on survival time. At the start of the game, the total points starts at zero. Points will be added for each enemy defeated, the number of points gained will be determined by which type of enemy was defeated. Upgrading equipment and structures will also add points. The time is what adds the most points to the total, and is determined by difficulty.
 
 # Difficulty Levels
+There are three difficulty levels: easy, normal, and hard. These levels will determine rates of spawning for the enemies, and how expensive items at the shop will be. On normal, spawning and prices are default. On easy, spawning and prices are decreased by 5%. On hard, spawning and prices are increased by 5%.
 
 # Cheat Mode
 
