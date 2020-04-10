@@ -12,6 +12,14 @@
 
 # Cheat Mode
 
+# Title Screen
+
+# Help Screen
+
+# About Screen
+
+# High Score Screen
+
 # Graphics & Images of Characters
 
 # Sound Effects
