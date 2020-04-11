@@ -10,3 +10,5 @@
 
 
 ![High Scores](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/resources/images/End%20of%20Game%20High%20Score.jpg)
+
+![List of High Scores](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/resources/images/List%20of%20High%20Scores.jpg)
