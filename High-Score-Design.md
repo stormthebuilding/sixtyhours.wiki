@@ -9,6 +9,6 @@
 * [Unit Test Utility](https://github.com/stormthebuilding/sixtyhours/blob/master/src/test/java/UnitTestUtil.java)
 
 
-![High Scores](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/resources/images/End%20of%20Game%20High%20Score.jpg)
+![End of game High Score](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/resources/images/End%20of%20Game%20High%20Score.jpg)
 
 ![List of High Scores](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/resources/images/List%20of%20High%20Scores.jpg)
