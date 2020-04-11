@@ -11,7 +11,8 @@ Attack Feature: Enemy attacks automatically after reaching the line (Required)<b
 
 ### Player shoot
 
-Shoot Check Feature： If click then deduct bullet count <br />
+Shoot Check Feature： <br />
+If click then deduct bullet count <br />
           &nbsp;&nbsp;&nbsp;&nbsp;
           if click hit <br />
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
