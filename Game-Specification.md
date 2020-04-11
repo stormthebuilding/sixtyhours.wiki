@@ -20,12 +20,16 @@ There are three difficulty levels: easy, normal, and hard. These levels will det
 # Cheat Mode
 
 # Title Screen
+This is the first screen that is displayed. It will have an option for the player to go to the Help screen to look at the instructions for the game and an option to start playing the game., 
 
 # Help Screen
+This screen will give the player step by step instructions to play the game.
 
 # About Screen
+This screen will give credit to the programmers who worked on the game and list the game version.
 
 # High Score Screen
+This screen will display a list of the top 5 high scores and give the player options to play the game again or quit the game.
 
 # Graphics & Images of Characters
 
