@@ -31,4 +31,4 @@ If click then deduct bullet count <br />
 # Key Responsibilities
 
 * ## Reshi Pasupuleti
-* Auxiliary screens (high scores, title screen, about, help)
+** Auxiliary screens (high scores, title screen, about, help)
