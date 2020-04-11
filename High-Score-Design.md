@@ -1,8 +1,9 @@
 # High Score Classes
-* HighScore Class
+[* HighScore Class](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/java/Model/HighScore.java)
 * Score Class
 * Difficulty Type (enum)
 
 # Unit Tests
 * HighScore Unit Tests
 * Score Unit Tests
+* Unit Test Utility
