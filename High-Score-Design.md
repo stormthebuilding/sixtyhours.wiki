@@ -4,6 +4,6 @@
 * [Difficulty Type (enum)](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/java/Model/DifficultyType.java)
 
 # Unit Tests
-* HighScore Unit Tests
-* Score Unit Tests
-* Unit Test Utility
+* [HighScore Unit Tests](https://github.com/stormthebuilding/sixtyhours/blob/master/src/test/java/HighScoreTest.java)
+* [Score Unit Tests](https://github.com/stormthebuilding/sixtyhours/blob/master/src/test/java/ScoreTest.java)
+* [Unit Test Utility](https://github.com/stormthebuilding/sixtyhours/blob/master/src/test/java/UnitTestUtil.java)
