@@ -12,7 +12,7 @@ Attack Feature: Enemy attacks automatically after reaching the line (Required)<b
 ### Player shoot
 
 Shoot Check Feature： If click then deduct bullet count <br />
-          &nbsp;&nbsp;if click hit <br />
+          (4*&nbsp;)if click hit <br />
           &nbsp;&nbsp;&nbsp;&nbsp;if enemy hp > 0 after deduction -> enemy got health deduct<br />
           &nbsp;&nbsp;&nbsp;&nbsp;if enemy hp <= 0 after deduction -> evoke enemy vanish method && evoke increase point method<br /> 
 
