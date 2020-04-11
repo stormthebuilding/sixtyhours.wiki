@@ -8,4 +8,5 @@ Date   | Tasks Accomplished                                                     
 4/3/20 | Updated proposal based on feedback.                                             | 0.25               |
 4/6/20 | Assigned developer responsibilities meeting.                                    | 0.33               |
 4/11/20| Edit Road Map | 0.5 |
-4/11/20|  |  |
+--- | Work with model design | 2 |
+--- |  |  |
