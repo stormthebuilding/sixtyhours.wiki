@@ -27,3 +27,8 @@ If click then deduct bullet count <br />
 # Beta
 
 # Release Candidate
+
+# Key Responsibilities
+
+## Reshi Pasupuleti
+* auxiliary screens (high scores, title screen, about, help)
