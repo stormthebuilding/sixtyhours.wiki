@@ -10,4 +10,6 @@ CpS 209
 |          | Updated Difficulty Level specifications in the project specifications based on the instructor's instructions. |               |
 | 4/6/2020 | Coding responsibilities meeting.                                                                              | 17 min 52 sec | 
 |               |
-|4/9/2020 |  High Score Design wiki document. Created HighScore class, Score class, unit tests for High Score class and Score class. Image sketches for High Score Achiever screen and List of High Scores screen." | 1hr 55 min                                                                                                               |
+|4/9/2020 |  High Score Design wiki document. Created HighScore class, Score class, unit tests for High Score class and Score class. Image sketches for High Score Achiever screen and List of High Scores screen. | 1hr 55 min                                                                                                               |               |
+|4/12/20 | Model: High Score class, Score class, corresponding unit tests completed. Completed High Score Design wiki document. Completed High Score screen, Title Screen, Help Screen, About Screen in Game Specification Document. | 1hr 45 min
+|               |
