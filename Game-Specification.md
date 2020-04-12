@@ -36,4 +36,4 @@ This screen will display a list of the top 5 high scores and give the player opt
 see Graphics Assets folder in main repo
 
 # Sound Effects
-see Audio Assets folder in main repo
+see Audio1, Audio2, Audio3, and Audio4 folders in main repo
