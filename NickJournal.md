@@ -9,4 +9,5 @@ Date   | Tasks Accomplished                                                     
 4/6/20 | Assigned developer responsibilities meeting.                                    | 0.33               |
 4/11/20| Edit Road Map | 0.5 |
 --- | Work with model design | 2 |
+--- | Discuss with Hansen and edit the Wiki | 0.5 |
 --- |  |  |
