@@ -27,7 +27,8 @@
 * setPoint(int point)
 * getScore()
 * setScore(int score)
-### Weapon Enum
+### Weapon Enum 
+Weapon {PISTOL, RIFLE, SNIPER, GRENADE}
 # Stronghold (! pending ! to merge into the world class)'
 * int health = 100
 * getHealth()
@@ -39,3 +40,4 @@
 * attack()
 * EnemyType type
 ### Enermy Enum
+EnemyType {BASIC, ADVANCED, BOSS}
