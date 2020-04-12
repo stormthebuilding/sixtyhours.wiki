@@ -33,5 +33,7 @@ This screen will give credit to the programmers who worked on the game and list 
 This screen will display a list of the top 5 high scores and give the player options to play the game again or quit the game.
 
 # Graphics & Images of Characters
+see Graphics Assets folder in main repo
 
 # Sound Effects
+see Audio Assets folder in main repo
