@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/stormthebuilding/sixtyhours/master/Model%20Diagram.png)
+
 # World
 * String difficulty
 * String userName
