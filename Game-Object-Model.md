@@ -7,12 +7,12 @@
 
 * private instance
 * public static instance()
-*getDifficulty()
-*setDifficulty(String difficulty)
-*getUserName()
-*setUserName(String userName)
-*getId()
-*setId(int id)
+* getDifficulty()
+* setDifficulty(String difficulty)
+* getUserName()
+* setUserName(String userName)
+* getId()
+* setId(int id)
  
 # Player (! pending ! to merge into the world class)
 * int clipCapacity;
