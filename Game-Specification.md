@@ -18,7 +18,9 @@ Scoring is determined in several different ways. The player can gain points by d
 There are three difficulty levels: easy, normal, and hard. These levels will determine rates of spawning for the enemies, and how expensive items at the shop will be. On normal, spawning and prices are default. On easy, spawning and prices are decreased by 5%. On hard, spawning and prices are increased by 5%. Difficulty will also decide how many waves must be completed in order for the player to win.
 
 # Cheat Mode
-A mouse click can kill all enemy in the screen.
+A mouse click in the game window will immediately kill all enemies on the screen.
+The point will become to 1000000.
+A button will show on the screen directly enter the next stage.
 
 # Title Screen
 This is the first screen that is displayed. It will have an option for the player to go to the Help screen to look at the instructions for the game and an option to start playing the game., 
