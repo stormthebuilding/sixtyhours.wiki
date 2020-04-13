@@ -9,7 +9,6 @@
 |Player Shoot||
 |Player Reload||
 |Point System||
-|------|------|
 
 |Beta|Due: 4/25/20|
 |-----|-----------|
@@ -18,9 +17,7 @@
 |Difficulties||
 |Sounds||
 |Animations||
-|-----|-----------|
 
 |Release Candidate|Due: 4/29/20|
 |-----------------|------------|
 |Special Abilities||
-|---------|--------|
