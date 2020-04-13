@@ -8,7 +8,7 @@
 |Enemy Attack|Kevin|
 |Player Shoot||
 |Player Reload||
-|Point System||
+|Point System|Kevin|
 
 |Beta|Due: 4/25/20|
 |-----|-----------|
