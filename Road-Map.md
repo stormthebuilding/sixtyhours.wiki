@@ -15,6 +15,7 @@
 |Shop|Kevin|
 |Cheat Mode||
 |Difficulties||
+|Enemy Types||
 |Sounds||
 |Animations||
 
