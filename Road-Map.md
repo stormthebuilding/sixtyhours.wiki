@@ -1,34 +1,26 @@
-# Alpha
+|Alpha|Due: 4/18/20|
+|-----|------------|
+|Main Menu||
+|Auxiliary Screens||
+|Highscores||
+|Load/Save||
+|Enemy Move|Kevin|
+|Enemy Attack|Kevin|
+|Player Shoot||
+|Player Reload||
+|Point System||
+|------|------|
 
-## Critical Core Features 
+|Beta|Due: 4/25/20|
+|-----|-----------|
+|Shop|Kevin|
+|Cheat Mode||
+|Difficulties||
+|Sounds||
+|Animations||
+|-----|-----------|
 
-### Enemy Generate
-
-Move Feature: Enemy moves automatically after generate (Required)<br />
-[move to the line then stop]<br />
-Attack Feature: Enemy attacks automatically after reaching the line (Required)<br />
-[keep attacking before health Point Achieve 0]<br />
-
-### Player shoot
-
-Shoot Check Feature： <br />
-If click then deduct bullet count <br />
-          &nbsp;&nbsp;&nbsp;&nbsp;
-          if click hit <br />
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-          if enemy hp > 0 after deduction -> enemy got health deduct<br />
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-           if enemy hp <= 0 after deduction -> evoke enemy vanish method && evoke increase point method<br /> 
-
-### Player reload
-### Fort repair
-
-
-# Beta
-
-# Release Candidate
-
-# Key Responsibilities
-
-## Reshi Pasupuleti
-* Auxiliary screens (high scores, title screen, about, help)
+|Release Candidate|Due: 4/29/20|
+|-----------------|------------|
+|Special Abilities||
+|---------|--------|
