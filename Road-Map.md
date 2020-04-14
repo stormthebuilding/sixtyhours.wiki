@@ -3,9 +3,9 @@
 |Alpha|Due: 4/18/20|
 |-----|------------|
 |Main Menu||
-|Auxiliary Screens||Reshi|
-|Highscores||Reshi|
-|Load/Save||Caleb|
+|Auxiliary Screens|Reshi|
+|Highscores|Reshi|
+|Load/Save|Caleb|
 |Enemy Move|Kevin|
 |Enemy Attack|Kevin|
 |Player Shoot||
