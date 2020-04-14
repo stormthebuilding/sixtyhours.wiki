@@ -12,8 +12,8 @@
 |Player Reload||
 |Point System|Kevin|
 
-|Beta|Due: 4/25/20|
-|-----|-----------|
+|Beta|Due: 4/25/20|Feature Type| Development status| 
+|-----|-----------|------------|-------------------|
 |Shop|Kevin|
 |Cheat Mode||
 |Difficulties||
@@ -21,8 +21,8 @@
 |Sounds||
 |Animations||
 
-|Release Candidate|Due: 4/29/20|
-|-----------------|------------|
+|Release Candidate|Due: 4/29/20|Feature Type| Development status| 
+|-----------------|------------|------------|-------------------|
 |Special Abilities||       
 
 ## Key Responsilities
