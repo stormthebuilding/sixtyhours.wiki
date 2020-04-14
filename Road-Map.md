@@ -25,8 +25,8 @@
 |-----------------|------------|
 |Special Abilities||       
 
-
-|Key Responsibilities |Team Member|
+## Key Responsilities
+|Key Responsibility |Team Member|
 |-----------------|------------|
 |Game play| Nick|
 |Serialization | Caleb|
