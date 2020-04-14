@@ -3,7 +3,7 @@ CpS 209
 
 | Date     | Task Accomplished                                                                                             | Time Spent    |
 |----------|---------------------------------------------------------------------------------------------------------------|---------------|
-| 4/2/2020 | Initial team meeting. Brainstormed ideas and eventually settled on concept of Storm the House.                | 48 min 59 sec |
+| 4/2/2020 | Initial team meeting. Brainstormed ideas and eventually settled on concept of Storm the House.                | 1hr 59 sec |
 |          | Discussed the project proposal.                                                                               |               |
 |          | Worked on the Project proposal                                                                                |               |
 | 4/3/2020 | Final changes to project proposal and meeting with instructor and teammates.                                  | 1hr 47 sec    |
@@ -12,6 +12,6 @@ CpS 209
 |               |
 |4/9/2020 |  High Score Design wiki document. Created HighScore class, Score class, unit tests for High Score class and Score class. Image sketches for High Score Achiever screen and List of High Scores screen. | 1hr 55 min                                                                                                               |               |
 |4/12/20 | Model: High Score class, Score class, corresponding unit tests completed. Completed High Score Design wiki document. Completed High Score screen, Title Screen, Help Screen, About Screen in Game Specification Document. | 2hrs
-|4/13/20 | Meeting with Dr. Schaub. Updated Road Map according to Alpha requirements. Added comments to methods and unit tests. Created a test for saving scores. | 2hrs 40 min 
+|4/13/20 | Meeting with Dr. Schaub. Updated Road Map according to Alpha requirements. Added comments to methods and unit tests. Created a test for saving scores. | 2hrs 46 min 
 |              |
-## Total Time :              
+## Total Time : 9 hrs             
