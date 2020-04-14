@@ -3,8 +3,8 @@
 |Alpha|Due: 4/18/20|Feature Type| Development status| 
 |-----|------------|------------|-------------------|
 |Main Menu||
-|Auxiliary Screens|Reshi|
-|Highscores|Reshi|
+|Auxiliary Screens|Reshi|Required|In progress| 
+|Highscores|Reshi|Required|In progress| 
 |Load/Save|Caleb|
 |Enemy Move|Kevin|
 |Enemy Attack|Kevin|
