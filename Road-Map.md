@@ -3,9 +3,9 @@
 |Alpha|Due: 4/18/20|
 |-----|------------|
 |Main Menu||
-|Auxiliary Screens||
-|Highscores||
-|Load/Save||
+|Auxiliary Screens||Reshi|
+|Highscores||Reshi|
+|Load/Save||Caleb|
 |Enemy Move|Kevin|
 |Enemy Attack|Kevin|
 |Player Shoot||
@@ -28,8 +28,8 @@
 
 |Key Responsibilities |Team Member|
 |-----------------|------------|
-|Game play| Nick||
-|Serialization | Caleb||
-|Auxiliary screens | Reshi||
-|Game play| Kevin||
+|Game play| Nick|
+|Serialization | Caleb|
+|Auxiliary screens | Reshi|
+|Game play| Kevin|
 
