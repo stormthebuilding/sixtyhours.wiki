@@ -2,7 +2,7 @@
 
 |Alpha|Due: 4/18/20|Feature Type| Development status| 
 |-----|------------|------------|-------------------|
-|Main Menu||
+|Main Menu||Required|
 |Auxiliary Screens|Reshi|Required|In progress| 
 |Highscores|Reshi|Required|In progress| 
 |Load/Save|Caleb|Required|In progress|
