@@ -1,7 +1,7 @@
 # Road Map
 
-|Alpha|Due: 4/18/20|
-|-----|------------|
+|Alpha|Due: 4/18/20|Feature Type| Development status| 
+|-----|------------|------------|-------------------|
 |Main Menu||
 |Auxiliary Screens|Reshi|
 |Highscores|Reshi|
