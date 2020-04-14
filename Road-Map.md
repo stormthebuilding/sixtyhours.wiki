@@ -1,3 +1,5 @@
+# Road Map
+
 |Alpha|Due: 4/18/20|
 |-----|------------|
 |Main Menu||
@@ -21,4 +23,13 @@
 
 |Release Candidate|Due: 4/29/20|
 |-----------------|------------|
-|Special Abilities||
+|Special Abilities||       
+
+
+|Key Responsibilities |Team Member|
+|-----------------|------------|
+|Game play| Nick||
+|Serialization | Caleb||
+|Auxiliary screens | Reshi||
+|Game play| Kevin||
+
