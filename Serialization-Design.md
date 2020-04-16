@@ -23,7 +23,13 @@ END;
 * SCORE - The score     
 * DIFFICULTY - The level of difficulty the score was achieved on      
 * TYPE - The type of the enemy      
-* TYPE - The type of the weapon      
+* TYPE - The type of the weapon             
+
+### Source code files        
+* [Unit tests](https://github.com/stormthebuilding/sixtyhours/blob/master/src/test/java/WorldTest.java)
+* [Load/Save methods](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/java/Model/World.java)
+* [Serializer interface](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/java/Model/Serializer.java)
+
 
 
 
