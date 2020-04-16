@@ -16,4 +16,4 @@ CpS 209
 |4/14/20 | Worked on model- loadScores and saveScores method | 2 hours 
 |4/15/20 | Worked on writing to a file and the model - saveScores method | 2 hours
 |              |
-## Total Time : 11 hrs             
+## Total Time : 13 hrs             
