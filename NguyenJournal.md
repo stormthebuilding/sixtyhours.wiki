@@ -8,7 +8,7 @@ Date   | Tasks Accomplished                                                     
 4/11/20| Finished game serialization design. Worked on game design.                      | 5     |
 4/12/20| Submitted game design. Scheduled game design review.                            | 0.25  |
 4/13/20| Team meeting with Dr. Schaub. Made changes based on feedback.                   | 0.79  |   
-4/16/20| Revised wiki pages. Worked on save/load methods.                                | 1.08  |
+4/15/20| Revised wiki pages. Worked on save/load methods.                                | 1.08  |
 ### Total Time Spent
 15.17 hours
 
