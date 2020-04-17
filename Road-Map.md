@@ -3,9 +3,10 @@
 |Alpha|Due: 4/18/20|Feature Type| Development status| 
 |-----|------------|------------|-------------------|
 |Main Menu|Nick|Required|
-|Auxiliary Screens|Reshi|Required|In progress| 
+|Title Screen|Reshi|Required|Complete| 
 |Highscores|Reshi|Required|In progress| 
-|Load/Save|Caleb|Required|In progress|
+|HighScores Load/Save|Reshi|Required|Complete|
+|Game Load/Save|Caleb|Required|In progress|
 |Enemy Move|Kevin|Required|In progress|
 |Enemy Attack|Kevin|Required|In progress|
 |Player Shoot|Nick|Required|In progress|
@@ -14,6 +15,8 @@
 
 |Beta|Due: 4/25/20|Feature Type| Development status| 
 |-----|-----------|------------|-------------------|
+|Help Screen|Reshi|Required|Not in progress|
+|About Screen|Reshi|Required|In progress|
 |Shop|Kevin|Required|Not in progress|
 |Cheat Mode||Required|Not in progress|
 |Difficulties||Required|Not in progress|
