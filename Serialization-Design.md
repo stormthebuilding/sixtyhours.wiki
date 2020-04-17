@@ -29,7 +29,8 @@ END;
 * [Unit tests](https://github.com/stormthebuilding/sixtyhours/blob/master/src/test/java/WorldTest.java)
 * [Load/Save methods](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/java/Model/World.java)
 * [Serializer interface](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/java/Model/Serializer.java)
-* Save file
+* [Test load file](https://github.com/stormthebuilding/sixtyhours/blob/master/testLoad.txt)
+
 
 
 
