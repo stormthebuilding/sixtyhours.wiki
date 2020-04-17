@@ -11,5 +11,5 @@ Date   | Tasks Accomplished                                                     
 4/15/20| Revised wiki pages. Worked on save/load methods.                                | 1.08  |
 4/16/20| Improved serialization unit tests. Worked on game serialization                 | 2     |
 ### Total Time Spent
-16.38 hours
+17.17 hours
 
