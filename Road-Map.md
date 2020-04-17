@@ -17,6 +17,7 @@
 |-----|-----------|------------|-------------------|
 |Help Screen|Reshi|Required|Not in progress|
 |About Screen|Reshi|Required|In progress|
+|Waves||Required|Not in progress|
 |Shop|Kevin|Required|Not in progress|
 |Cheat Mode||Required|Not in progress|
 |Difficulties||Required|Not in progress|
