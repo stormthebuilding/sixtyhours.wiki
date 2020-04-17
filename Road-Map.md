@@ -2,14 +2,14 @@
 
 |Alpha|Due: 4/18/20|Feature Type| Development status| 
 |-----|------------|------------|-------------------|
-|Main Menu||Required|
+|Main Menu|Nick|Required|
 |Auxiliary Screens|Reshi|Required|In progress| 
 |Highscores|Reshi|Required|In progress| 
 |Load/Save|Caleb|Required|In progress|
 |Enemy Move|Kevin|Required|In progress|
 |Enemy Attack|Kevin|Required|In progress|
-|Player Shoot||Required|In progress|
-|Player Reload||Required|In progress|
+|Player Shoot|Nick|Required|In progress|
+|Player Reload|Nick|Required|In progress|
 |Point System|Kevin|Required|In progress|
 
 |Beta|Due: 4/25/20|Feature Type| Development status| 
