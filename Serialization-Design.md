@@ -30,6 +30,7 @@ END;
 * [Load/Save methods](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/java/Model/World.java)
 * [Serializer interface](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/java/Model/Serializer.java)
 * [Test load file](https://github.com/stormthebuilding/sixtyhours/blob/master/testLoad.txt)
+* [Test save file](https://github.com/stormthebuilding/sixtyhours/blob/master/testSave.txt)
 
 
 
