@@ -2,14 +2,14 @@ Nick Wang's Journal (Storm the Building) CPS 209
 ==================================================================
 
 Date   | Tasks Accomplished                                                              | Time Spent (hours) | Total |
--------|---------------------------------------------------------------------------------|--------------------|
-4/2/20 | Team meetings. Prepare for the project.                                         | 0.33               |
----    | Make a sketch for the project and discuss details with teammates.               | 0.5                |
-4/3/20 | Updated proposal based on feedback.                                             | 0.25               |
-4/6/20 | Assigned developer responsibilities meeting.                                    | 0.33               |
-4/11/20| Edit Road Map | 0.5 |
---- | Work with model design | 2 |
---- | Discuss with Hansen and edit the Wiki | 0.5 |
-4/14/20| Making Up Meeting | 0.5 |
-4/17/20| Team meeting | 0.33 |
---- |  |  |
+-------|---------------------------------------------------------------------------------|--------------------|-----|
+4/2/20 | Team meetings. Prepare for the project.                                         | 0.33               | |
+---    | Make a sketch for the project and discuss details with teammates.               | 0.5                | |
+4/3/20 | Updated proposal based on feedback.                                             | 0.25               | |
+4/6/20 | Assigned developer responsibilities meeting.                                    | 0.33               | |
+4/11/20| Edit Road Map | 0.5 | |
+--- | Work with model design | 2 | |
+--- | Discuss with Hansen and edit the Wiki | 0.5 | |
+4/14/20| Making Up Meeting | 0.5 | |
+4/17/20| Team meeting | 0.33 | 5.25|
+--- |  |  | |
