@@ -10,4 +10,6 @@ Date   | Tasks Accomplished                                                     
 4/11/20| Edit Road Map | 0.5 |
 --- | Work with model design | 2 |
 --- | Discuss with Hansen and edit the Wiki | 0.5 |
+4/14/20| Making Up Meeting | 0.5 |
+4/17/20| Team meeting | 0.33 |
 --- |  |  |
