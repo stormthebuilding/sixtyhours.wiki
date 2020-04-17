@@ -4,11 +4,12 @@ Date   | Tasks Accomplished                                                     
 4/2/20 | Team meetings. Set up GitHub project. Wrote up project proposal.                | 3.98  |
 4/3/20 | Presented proposal. Updated proposal based on feedback. Finished Github setup.  | 1.83  |
 4/6/20 | Assigned developer responsibilities. Started on game serialization design.      | 0.74  |
-4/10/20 | Worked on game serialization design.                                           | 1     |
+4/10/20| Worked on game serialization design.                                            | 1     |
 4/11/20| Finished game serialization design. Worked on game design.                      | 5     |
 4/12/20| Submitted game design. Scheduled game design review.                            | 0.25  |
 4/13/20| Team meeting with Dr. Schaub. Made changes based on feedback.                   | 0.79  |   
 4/15/20| Revised wiki pages. Worked on save/load methods.                                | 1.08  |
+4/16/20| Improved serialization unit tests. Worked on game serialization                 | 2     |
 ### Total Time Spent
-15.17 hours
+16.38 hours
 
