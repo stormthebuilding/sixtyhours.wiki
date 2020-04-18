@@ -3,8 +3,7 @@
 |Alpha|Due: 4/18/20|Feature Type| Development status| 
 |-----|------------|------------|-------------------|
 |Main Menu|Nick|Required|
-|Title Screen|Reshi|Required|Complete| 
-|Highscores|Reshi|Required|In progress| 
+|Title Screen|Reshi|Required|Complete|  
 |HighScores Load/Save|Reshi|Required|Complete|
 |Game Load/Save|Caleb|Required|Complete|
 |Enemy Move|Kevin|Required|Complete|
@@ -17,6 +16,7 @@
 |-----|-----------|------------|-------------------|
 |Help Screen|Reshi|Required|Not in progress|
 |About Screen|Reshi|Required|In progress|
+|Qualifying Highscores|Reshi|Required|In progress|
 |Waves||Required|Not in progress|
 |Shop|Kevin|Required|Not in progress|
 |Cheat Mode|Caleb|Required|Not in progress|
