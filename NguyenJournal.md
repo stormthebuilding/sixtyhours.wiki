@@ -12,5 +12,5 @@ Date   | Tasks Accomplished                                                     
 4/16/20| Improved serialization unit tests. Worked on game serialization                 | 2     |
 4/17/20| Finished game serialization for Alpha. Refined unit tests. Updated documents.   | 3.99  |
 ### Total Time Spent
-17.17 hours
+21.16 hours
 
