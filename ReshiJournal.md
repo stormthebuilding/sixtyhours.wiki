@@ -14,6 +14,9 @@ CpS 209
 |4/12/20 | Model: High Score class, Score class, corresponding unit tests completed. Completed High Score Design wiki document. Completed High Score screen, Title Screen, Help Screen, About Screen in Game Specification Document. | 2hrs
 |4/13/20 | Meeting with Dr. Schaub. Updated Road Map according to Alpha requirements. Added comments to methods and unit tests. Created a test for saving scores. | 2hrs 46 min 
 |4/14/20 | Worked on model- loadScores and saveScores method | 2 hours 
-|4/15/20 | Worked on writing to a file and the model - saveScores method | 2 hours
+|4/15/20 | Worked on writing to a file and the model - saveScores method | 2 hours 40 min
+|4/16/20 | Worked on reading and writing to a file- saveScores method and unit test | 3 hours
+|4/17/20 | Completed saveScores and loadScores methods and unit tests. Added title screen and connected it to game play screen. | 3 hours 30 min
+|4/18/20 | Edited Road Map and README document| 30 min
 |              |
-## Total Time : 13 hrs             
+## Total Time : 2o hrs 40 min            
