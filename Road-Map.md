@@ -24,6 +24,8 @@
 |Enemy Types||Required|Not in progress|
 |Sounds||Required|Not in progress|
 |Animations||Not required|Not in progress|
+|Game Update 20 times per second||||
+|Game Weapons||||
 
 |Release Candidate|Due: 4/29/20|Feature Type| Development status| 
 |-----------------|------------|------------|-------------------|
