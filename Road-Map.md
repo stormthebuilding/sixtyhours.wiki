@@ -6,7 +6,7 @@
 |Title Screen|Reshi|Required|Complete| 
 |Highscores|Reshi|Required|In progress| 
 |HighScores Load/Save|Reshi|Required|Complete|
-|Game Load/Save|Caleb|Required|In progress|
+|Game Load/Save|Caleb|Required|Complete|
 |Enemy Move|Kevin|Required|In progress|
 |Enemy Attack|Kevin|Required|In progress|
 |Player Shoot|Nick|Required|In progress|
