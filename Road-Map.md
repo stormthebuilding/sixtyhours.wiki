@@ -19,7 +19,7 @@
 |About Screen|Reshi|Required|In progress|
 |Waves||Required|Not in progress|
 |Shop|Kevin|Required|Not in progress|
-|Cheat Mode||Required|Not in progress|
+|Cheat Mode|Caleb|Required|Not in progress|
 |Difficulties||Required|Not in progress|
 |Enemy Types||Required|Not in progress|
 |Sounds||Required|Not in progress|
