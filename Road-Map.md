@@ -7,8 +7,8 @@
 |Highscores|Reshi|Required|In progress| 
 |HighScores Load/Save|Reshi|Required|Complete|
 |Game Load/Save|Caleb|Required|Complete|
-|Enemy Move|Kevin|Required|In progress|
-|Enemy Attack|Kevin|Required|In progress|
+|Enemy Move|Kevin|Required|Complete|
+|Enemy Attack|Kevin|Required|Complete|
 |Player Shoot|Nick|Required|In progress|
 |Player Reload|Nick|Required|In progress|
 |Point System|Kevin|Required|In progress|
