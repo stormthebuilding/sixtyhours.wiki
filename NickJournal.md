@@ -11,6 +11,6 @@ Date   | Tasks Accomplished                                                     
 --- | Work with model design | 2 | |
 --- | Discuss with Hansen and edit the Wiki | 0.5 | |
 4/14/20| Making Up Meeting | 0.5 | |
-4/17/20| Team meeting | 0.5 | 5.42|
-4/17/20| Game model meeting | 0.33 | 5.75|
+4/17/20| Team meeting | 0.5 |5.42|
+4/17/20| Game model meeting | 0.33 |5.75|
 --- |  |  | |
