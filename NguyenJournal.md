@@ -10,6 +10,7 @@ Date   | Tasks Accomplished                                                     
 4/13/20| Team meeting with Dr. Schaub. Made changes based on feedback.                   | 0.79  |   
 4/15/20| Revised wiki pages. Worked on save/load methods.                                | 1.08  |
 4/16/20| Improved serialization unit tests. Worked on game serialization                 | 2     |
+4/17/20| Finished game serialization for Alpha. Refined unit tests. Updated documents.   | 3.99  |
 ### Total Time Spent
 17.17 hours
 
