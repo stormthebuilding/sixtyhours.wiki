@@ -2,7 +2,7 @@
 
 |Alpha|Due: 4/18/20|Feature Type| Development status| 
 |-----|------------|------------|-------------------|
-|Main Menu|Nick|Required|
+|Main Menu|Nick|Required|Complete|
 |Title Screen|Reshi|Required|Complete|  
 |HighScores Load/Save|Reshi|Required|Complete|
 |Game Load/Save|Caleb|Required|Complete|
