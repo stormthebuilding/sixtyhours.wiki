@@ -6,9 +6,9 @@
 |4/17|created game window|1 hour|
 |4/17|made enemies spawn|2 hours|
 |4/17|finished enemy movement|5.5 hours|
-
+|4/18|finished enemy attack|1 hour|
 
 
 |Total Time|
 |----------|
-|11.5 hours|
+|12.5 hours|
