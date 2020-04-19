@@ -5,7 +5,6 @@
 |Main Menu|Nick|Required|Complete|
 |Title Screen|Reshi|Required|Complete|  
 |HighScores Load/Save|Reshi|Required|Complete|
-|Game Load/Save|Caleb|Required|Complete|
 |Enemy Move|Kevin|Required|Complete|
 |Enemy Attack|Kevin|Required|Complete|
 |Player Shoot|Nick|Required|Complete|
@@ -19,6 +18,7 @@
 |Qualifying Highscores|Reshi|Required| Not in progress|
 |Waves||Required|Not in progress|
 |Shop|Kevin|Required|Not in progress|
+|Game Load/Save|Caleb|Required|In progress|
 |Cheat Mode|Caleb|Required|Not in progress|
 |Difficulties||Required|Not in progress|
 |Enemy Types||Required|Not in progress|
