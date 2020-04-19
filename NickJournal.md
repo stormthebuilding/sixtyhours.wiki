@@ -14,4 +14,5 @@ Date   | Tasks Accomplished                                                     
 4/17/20| Team meeting | 0.5 |5.42|
 4/17/20| Game model meeting | 0.33 |5.75|
 4/18/20 | Programming | 8 | 13.75 |
+--- | Edit the readme (record video) and road map | 1 | 14.75 |
 --- |  |  | |
