@@ -8,8 +8,8 @@
 |Game Load/Save|Caleb|Required|Complete|
 |Enemy Move|Kevin|Required|Complete|
 |Enemy Attack|Kevin|Required|Complete|
-|Player Shoot|Nick|Required|In progress|
-|Player Reload|Nick|Required|In progress|
+|Player Shoot|Nick|Required|Complete|
+|Player Reload|Nick|Required|Complete|
 |Point System|Kevin|Required|In progress|
 
 |Beta|Due: 4/25/20|Feature Type| Development status| 
