@@ -16,12 +16,12 @@
 |Help Screen|Reshi|Required|Not in progress|
 |About Screen|Reshi|Required|In progress|
 |Qualifying Highscores|Reshi|Required| Not in progress|
-|Waves||Required|Not in progress|
+|Waves|Kevin|Required|Not in progress|
 |Shop|Kevin|Required|Not in progress|
 |Game Load/Save|Caleb|Required|In progress|
 |Cheat Mode|Caleb|Required|Not in progress|
 |Difficulties||Required|Not in progress|
-|Enemy Types||Required|Not in progress|
+|Enemy Types|Kevin|Required|Not in progress|
 |Sounds||Required|Not in progress|
 |Animations||Not required|Not in progress|
 |Game Update 20 times per second||||
