@@ -9,7 +9,7 @@
 |Enemy Attack|Kevin|Required|Complete|
 |Player Shoot|Nick|Required|Complete|
 |Player Reload|Nick|Required|Complete|
-|Point System|Kevin|Required|In progress|
+|Point System|Kevin|Required|Complete|
 
 |Beta|Due: 4/25/20|Feature Type| Development status| 
 |-----|-----------|------------|-------------------|
