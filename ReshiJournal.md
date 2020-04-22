@@ -18,5 +18,8 @@ CpS 209
 |4/16/20 | Worked on reading and writing to a file- saveScores method and unit test | 3 hours
 |4/17/20 | Completed saveScores and loadScores methods and unit tests. Added title screen and connected it to game play screen. | 3 hours 30 min
 |4/18/20 | Edited Road Map and README document| 30 min
+|4/20/20 | Made About Screen and Help Screen accessible from Title screen| 1hr 50 min
+|4/21/20 | Created AboutWindow, HelpWindow java, fxml files and corresponding event handlers for About and Help buttons| 2 hours
+|4/22/20 | Debugged AboutWindow.fxml. Completed content on About Screen and Help screen.| 3 hours
 |              |
-## Total Time : 2o hrs 40 min            
+## Total Time : 27 hrs 30 min            
