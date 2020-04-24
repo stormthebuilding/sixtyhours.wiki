@@ -11,7 +11,8 @@ Date   | Tasks Accomplished                                                     
 4/15/20| Revised wiki pages. Worked on save/load methods.                                | 1.08  |
 4/16/20| Improved serialization unit tests. Worked on game serialization                 | 2     |
 4/17/20| Finished game serialization for Alpha. Refined unit tests. Updated documents.   | 3.99  |
-4/18/20| Updated game serialization to keep up with code changes. Attempted to implement save functionality |4.69 | 
+4/18/20| Updated game serialization to keep up with code changes. Attempted to implement save functionality. |4.69 |
+4/23/20| Finished save function for now. Worked on load function                         | 1.57  |         
 ### Total Time Spent
-25.85 hours
+27.42 hours
 
