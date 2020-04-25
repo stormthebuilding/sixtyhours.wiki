@@ -20,6 +20,8 @@ CpS 209
 |4/18/20 | Edited Road Map and README document| 30 min
 |4/20/20 | Made About Screen and Help Screen accessible from Title screen| 1hr 50 min
 |4/21/20 | Created AboutWindow, HelpWindow java, fxml files and corresponding event handlers for About and Help buttons| 2 hours
-|4/22/20 | Debugged AboutWindow.fxml. Completed content on About Screen and Help screen.| 3 hours
+|4/22/20 | Debugged AboutWindow.fxml. Completed content on About Screen and worked on Help screen.| 2 hours
+|4/23/20 | Worked on the addHighscore method and added a processScore method to help with the determining of high scores.|3 hours
+|4/24/20 | Completed the Help screen and corresponding java file, | 1 hour
 |              |
-## Total Time : 27 hrs 30 min            
+## Total Time : 31 hrs 30 min            
