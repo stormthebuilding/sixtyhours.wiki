@@ -13,9 +13,9 @@
 
 |Beta|Due: 4/25/20|Feature Type| Development status| 
 |-----|-----------|------------|-------------------|
-|Help Screen|Reshi|Required|Not in progress|
-|About Screen|Reshi|Required|In progress|
-|Qualifying Highscores|Reshi|Required| Not in progress|
+|Help Screen|Reshi|Required|Complete|
+|About Screen|Reshi|Required|Complete|
+|Qualifying Highscores|Reshi|Required| Complete|
 |Waves|Kevin|Required|In progress|
 |Shop|Kevin & Nick|Required|Complete|
 |Game Load/Save|Caleb|Required|In progress|
@@ -30,6 +30,8 @@
 |Special Abilities||Not Required|Not in progress|
 |Difficulties||Required|Not in progress|
 |Menu Window|Nick|Required|in progress|
+|Highscores screen|Reshi|Required|In progress|
+|
 ## Key Responsilities
 |Key Responsibility |Team Member|
 |-----------------|------------|
