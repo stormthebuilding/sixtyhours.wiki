@@ -17,18 +17,17 @@
 |About Screen|Reshi|Required|In progress|
 |Qualifying Highscores|Reshi|Required| Not in progress|
 |Waves|Kevin|Required|In progress|
-|Shop|Kevin|Required|In progress|
+|Shop(Weapons)|Kevin|Required|Complete|
 |Game Load/Save|Caleb|Required|In progress|
 |Cheat Mode|Caleb|Required|Not in progress|
 |Difficulties||Required|Not in progress|
-|Enemy Types|Kevin|Required|Not in progress|
-|Sounds||Required|Not in progress|
-|Animations||Not required|Not in progress|
+|Enemy Types|Kevin|Required|Complete|
 |Game Update 20 times per second||||
 |Game Weapons||||
 
 |Release Candidate|Due: 4/29/20|Feature Type| Development status| 
 |-----------------|------------|------------|-------------------|
+|Sounds||Required|Not in progress|
 |Special Abilities||Not Required|Not in progress|
 
 ## Key Responsilities
