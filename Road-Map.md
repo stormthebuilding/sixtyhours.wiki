@@ -22,7 +22,7 @@
 |Cheat Mode|Caleb|Required|Not in progress|
 |Difficulties||Required|Not in progress|
 |Enemy Types|Kevin|Required|Complete|
-|Game Weapons|Kevin|Required|Complete|
+|Game Weapons|Kevin & Nick|Required|Complete|
 |Gameover|Nick|Required|in progress|
 |Menu Window|Nick|Required|in progress|
 
