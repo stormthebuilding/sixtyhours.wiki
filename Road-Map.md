@@ -23,7 +23,7 @@
 |Difficulties||Required|Not in progress|
 |Enemy Types|Kevin|Required|Complete|
 |Game Update 20 times per second||||
-|Game Weapons||||
+|Game Weapons|Kevin|Required|Complete|
 
 |Release Candidate|Due: 4/29/20|Feature Type| Development status| 
 |-----------------|------------|------------|-------------------|
