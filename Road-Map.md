@@ -24,6 +24,7 @@
 |Enemy Types|Kevin|Required|Complete|
 |Game Weapons|Kevin|Required|Complete|
 |Gameover|Nick|Required|in progress|
+|Menu Window|Nick|Required|in progress|
 
 |Release Candidate|Due: 4/29/20|Feature Type| Development status| 
 |-----------------|------------|------------|-------------------|
