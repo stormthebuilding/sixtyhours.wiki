@@ -17,5 +17,5 @@ Date   | Tasks Accomplished                                                     
 --- | Tidy the code and Implement the player's function in Game(shoot and reload) | 7 | 13.75 |
 --- | Edit the readme (record video) and road map | 1 | 14.75 |
 4/24/20| Tidy up the player class and weapon class, change the view | 1 | 15.75 |
-4/25/20 |  |  | |
+4/25/20 | Edit the view and modify the code(Weapon and GameWindow) with the view | 6 | 21.75 |
 --- |  |  | |
