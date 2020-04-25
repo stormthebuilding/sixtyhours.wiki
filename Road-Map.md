@@ -31,7 +31,7 @@
 |Difficulties||Required|Not in progress|
 |Menu Window|Nick|Required|in progress|
 |Highscores screen|Reshi|Required|In progress|
-|
+
 ## Key Responsilities
 |Key Responsibility |Team Member|
 |-----------------|------------|
