@@ -12,8 +12,9 @@ Date   | Tasks Accomplished                                                     
 4/16/20| Improved serialization unit tests. Worked on game serialization                 | 2     |
 4/17/20| Finished game serialization for Alpha. Refined unit tests. Updated documents.   | 3.99  |
 4/18/20| Updated game serialization to keep up with code changes. Attempted to implement save functionality. |4.69 |
-4/23/20| Finished save function for now. Worked on load function                         | 1.57  |         
+4/23/20| Finished save function for now. Worked on load function.                        | 1.57  |         
 4/24/20| Added serialization methods for the World class. Finished save and load functions on model side. |2.20|
+4/25/20| Updated game serialization. Save/load is fully functional. Added cheat mode. Fixed bugs. |4.52|
 ### Total Time Spent
-29.62 hours
+34.14 hours
 
