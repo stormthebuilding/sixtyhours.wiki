@@ -16,7 +16,7 @@
 |Help Screen|Reshi|Required|Complete|
 |About Screen|Reshi|Required|Complete|
 |Qualifying Highscores|Reshi|Required| Complete|
-|Waves|Kevin|Required|In progress|
+|Waves|Kevin|Required|Complete|
 |Shop|Kevin & Nick|Required|Complete|
 |Game Load/Save|Caleb|Required|Complete|
 |Cheat Mode|Caleb|Required|Complete|
