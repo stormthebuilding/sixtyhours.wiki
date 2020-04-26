@@ -18,8 +18,8 @@
 |Qualifying Highscores|Reshi|Required| Complete|
 |Waves|Kevin|Required|In progress|
 |Shop|Kevin & Nick|Required|Complete|
-|Game Load/Save|Caleb|Required|In progress|
-|Cheat Mode|Caleb|Required|Not in progress|
+|Game Load/Save|Caleb|Required|Complete|
+|Cheat Mode|Caleb|Required|Complete|
 |Enemy Types|Kevin|Required|Complete|
 |Game Weapons|Kevin & Nick|Required|Complete|
 |Gameover|Nick|Required|Complete|
