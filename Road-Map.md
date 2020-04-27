@@ -28,7 +28,7 @@
 |-----------------|------------|------------|-------------------|
 |Sounds|Caleb|Required|Not in progress|
 |Special Abilities||Not Required|Not in progress|
-|Difficulties||Required|Not in progress|
+|Difficulties|Kevin|Required|Not in progress|
 |Menu Window|Nick|Required|in progress|
 |Highscores screen|Reshi|Required|In progress|
 
