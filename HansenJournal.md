@@ -17,4 +17,4 @@
 
 |Total Time|
 |----------|
-|12.5 hours|
+|38 hours|
