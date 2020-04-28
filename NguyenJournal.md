@@ -15,6 +15,7 @@ Date   | Tasks Accomplished                                                     
 4/23/20| Finished save function for now. Worked on load function.                        | 1.57  |         
 4/24/20| Added serialization methods for the World class. Finished save and load functions on model side. |2.20|
 4/25/20| Updated game serialization. Save/load is fully functional. Added cheat mode. Fixed bugs. |4.68|
+4/27/20| Changed the way game serialization saved some objects. Fixed bugs. Attempted to update various GUI elements after loading a saved game. |3.87|
 ### Total Time Spent
-34.31 hours
+38.18 hours
 
