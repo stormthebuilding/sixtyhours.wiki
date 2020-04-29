@@ -18,4 +18,6 @@ Date   | Tasks Accomplished                                                     
 --- | Edit the readme (record video) and road map | 1 | 14.75 |
 4/24/20| Tidy up the player class and weapon class, change the view | 1 | 15.75 |
 4/25/20 | Edit the view and modify the code(Weapon and GameWindow) with the view | 6 | 21.75 |
+--- | bug fix and add game over status view | 3 | 24.75 |
+--- | meeting and record demo video | 1 | 25.75 |
 --- |  |  | |
