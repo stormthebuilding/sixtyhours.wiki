@@ -11,7 +11,7 @@ CpS 209
 | 4/6/2020 | Coding responsibilities meeting.                                                                              | 17 min 52 sec | 
 |               |
 |4/9/2020 |  High Score Design wiki document. Created HighScore class, Score class, unit tests for High Score class and Score class. Image sketches for High Score Achiever screen and List of High Scores screen. | 1hr 55 min                                                                                                               |               |
-|4/12/20 | Model: High Score class, Score class, corresponding unit tests completed. Completed High Score Design wiki document. Completed High Score screen, Title Screen, Help Screen, About Screen in Game Specification Document. | 2hrs
+|4/12/20 | Model: High Score class, Score class, corresponding unit tests completed. Completed High Score Design wiki document. Completed High Score screen, Title Screen, Help Screen, About Screen details in Game Specification Document. | 2hrs
 |4/13/20 | Meeting with Dr. Schaub. Updated Road Map according to Alpha requirements. Added comments to methods and unit tests. Created a test for saving scores. | 2hrs 46 min 
 |4/14/20 | Worked on model- loadScores and saveScores method | 2 hours 
 |4/15/20 | Worked on writing to a file and the model - saveScores method | 2 hours 40 min
