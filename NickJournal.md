@@ -20,4 +20,6 @@ Date   | Tasks Accomplished                                                     
 4/25/20 | Edit the view and modify the code(Weapon and GameWindow) with the view | 6 | 21.75 |
 --- | bug fix and add game over status view | 3 | 24.75 |
 --- | meeting and record demo video | 1 | 25.75 |
+4/27/20 | team discussion and wiki edit | 0.33 | 26.08 |
+4/28/20 | team discussion and wiki edit  | 0.34 | 26.42 |
 --- |  |  | |
