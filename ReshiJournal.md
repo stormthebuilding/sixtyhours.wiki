@@ -22,6 +22,9 @@ CpS 209
 |4/21/20 | Created AboutWindow, HelpWindow java, fxml files and corresponding event handlers for About and Help buttons| 2 hours
 |4/22/20 | Debugged AboutWindow.fxml. Completed content on About Screen and worked on Help screen.| 2 hours
 |4/23/20 | Worked on the addHighscore method and added a processScore method to help with the determining of high scores.|3 hours
-|4/24/20 | Completed the Help screen and corresponding java file, | 1 hour
+|4/24/20 | Completed the Help screen and corresponding java file. | 1 hour
+|4/25/20 | Worked on the Highscores screen java and fxml | 1 hour
+|4/27/20 | Updated title screen and added drop down for difficulty levels and textfield for the player's name| 30 min
+|4/28/20 | Worked on polish for all auxiliary screens based on instructor's feedback. Added images and a sound effect. Added code to display screen congratulating user when he makes a new highscore. Implemented Highscore screen dropdown on GameWindow.| 4 hours
 |              |
-## Total Time : 31 hrs 30 min            
+## Total Time : 36 hrs           
