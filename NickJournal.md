@@ -22,4 +22,5 @@ Date   | Tasks Accomplished                                                     
 --- | meeting and record demo video | 1 | 27.75 |
 4/27/20 | team discussion and wiki edit | 0.33 | 28.08 |
 4/28/20 | team discussion and wiki edit  | 0.34 | 28.42 |
+--- | modify the code and bug shot | 8 | 36.42 |
 --- |  |  | |
