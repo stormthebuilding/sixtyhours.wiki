@@ -30,7 +30,7 @@
 |Special Abilities||Not Required|Not in progress|
 |Difficulties|Kevin|Required|Not in progress|
 |Full Shoot Function|Nick|Required|Complete|
-|Menu Window|Nick|Required|in progress|
+|Menu Window|Nick & Caleb & Reshi|Required|in progress|
 |Highscores screen|Reshi|Required|In progress|
 
 ## Key Responsilities
