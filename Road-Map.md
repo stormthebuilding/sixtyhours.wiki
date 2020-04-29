@@ -26,7 +26,7 @@
 
 |Release Candidate|Due: 4/29/20|Feature Type| Development status| 
 |-----------------|------------|------------|-------------------|
-|Sounds|Caleb|Required|Not in progress|
+|Sounds|Caleb|Required|Complete|
 |Special Abilities||Not Required|Not in progress|
 |Difficulties|Kevin|Required|Not in progress|
 |Menu Window|Nick|Required|in progress|
