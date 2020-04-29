@@ -1,3 +1,4 @@
+![Title screen screenshot](https://github.com/stormthebuilding/sixtyhours/blob/master/src/main/resources/images/group%20project%20title%20screen.JPG)
 # Game 
 * [Project Proposal](https://github.com/stormthebuilding/sixtyhours/wiki/Project-Proposal)                 
 
