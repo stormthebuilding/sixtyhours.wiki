@@ -24,4 +24,5 @@ Date   | Tasks Accomplished                                                     
 4/28/20 | team discussion and wiki edit  | 0.34 | 28.42 |
 --- | modify the code and bug shot function: reload delay and miss shot | 8 | 36.42 |
 --- | discuss the way to implement wave and game over, and bugs with Kevin | 0.5 | 37.92 |
+4/29/20 | discuss with group and record release candidate video | 1 | 38.92 |
 --- |  |  | |
