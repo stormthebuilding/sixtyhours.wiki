@@ -31,7 +31,8 @@
 |Difficulties|Kevin|Required|Not in progress|
 |Full Shoot Function|Nick|Required|Complete|
 |Menu Window|Nick & Caleb & Reshi|Required|in progress|
-|Highscores screen|Reshi|Required|In progress|
+|Highscores screen|Reshi|Required|Complete|
+|New Highscore congratulations screen|Reshi|Not required|Complete|
 
 ## Key Responsilities
 |Key Responsibility |Team Member|
