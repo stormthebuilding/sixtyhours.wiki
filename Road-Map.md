@@ -27,7 +27,6 @@
 |Release Candidate|Due: 4/29/20|Feature Type| Development status| 
 |-----------------|------------|------------|-------------------|
 |Sounds|Caleb|Required|Complete|
-|Special Abilities||Not Required|Not in progress|
 |Difficulties|Kevin|Required|Not in progress|
 |Full Shoot Function|Nick|Required|Complete|
 |Menu Window|Nick & Caleb & Reshi|Required|in progress|
