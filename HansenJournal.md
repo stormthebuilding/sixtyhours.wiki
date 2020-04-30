@@ -13,8 +13,10 @@
 |4/23|worked on enemies and waves|6 hours|
 |4/24|finished enemies and worked on waves|5 hours|
 |4/25|finished waves|3 hours|
+|4/27|Worked on Difficulties|5 hours|
+|4/28|Worked on Difficulties|4 hours|
 
 
 |Total Time|
 |----------|
-|43 hours|
+|52 hours|
