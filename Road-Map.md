@@ -29,7 +29,7 @@
 |Sounds|Caleb|Required|Complete|
 |Difficulties|Kevin|Required|Not in progress|
 |Full Shoot Function|Nick|Required|Complete|
-|Menu Window|Nick & Caleb & Reshi|Required|in progress|
+|Menu Window|Nick & Caleb & Reshi|Required|Complete|
 |Highscores screen|Reshi|Required|Complete|
 |New Highscore congratulations screen|Reshi|Not required|Complete|
 
