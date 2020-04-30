@@ -26,5 +26,5 @@ Date   | Tasks Accomplished                                                     
 --- | discuss the way to implement wave and game over, and bugs with Kevin | 0.5 | 37.92 |
 4/29/20 | discuss with group and record release candidate video | 1 | 38.92 |
 --- | team communication and update wiki | 0.2 | 39.12 |
---- | try to eliminate bugs about save and load | 2 | 41.12 |
+--- | try to eliminate bugs caused by merge and one about save and load | 2 | 41.12 |
 --- |  |  | |
