@@ -17,6 +17,7 @@ Date   | Tasks Accomplished                                                     
 4/25/20| Updated game serialization. Save/load is fully functional. Added cheat mode. Fixed bugs. |4.68|
 4/27/20| Changed the way game serialization saved some objects. Fixed bugs. Attempted to update various GUI elements after loading a saved game. |3.87|
 4/28/20| Fixed serialization-related and misc bugs. Fully linked load function to GUI. Added sounds. Attempted but failed to fix a major bug. |7.16
+4/30/20| Code commenting and cleanup. Discovered and attempted to fix bug causing game to not be able to load. Worked with Nick to retrieve an older version of the game to submit. |1|
 ### Total Time Spent
-45.34 hours
+46.34 hours
 
