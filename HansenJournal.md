@@ -15,8 +15,9 @@
 |4/25|finished waves|3 hours|
 |4/27|Worked on Difficulties|5 hours|
 |4/28|Worked on Difficulties|4 hours|
+|5/1|Polished Gameplay|2 hours|
 
 
 |Total Time|
 |----------|
-|52 hours|
+|54 hours|
