@@ -27,4 +27,4 @@ Date   | Tasks Accomplished                                                     
 4/29/20 | discuss with group and record release candidate video | 1 | 38.92 |
 --- | team communication and update wiki | 0.2 | 39.12 |
 --- | try to eliminate bugs caused by merge and one about save and load | 2 | 41.12 |
---- |  |  | |
+5/1/20 | add comments and delete the useless classes | 1.5 | 42.62 |
